@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Bash(git push)",
+      "Bash(git push *)",
+      "Bash(git -C * push*)",
+      "Bash(git -c * push*)",
+      "Bash(git commit)",
+      "Bash(git commit *)",
+      "Bash(npx cf workers secrets update*)",
+      "Bash(npx wrangler secret put*)",
+      "PowerShell(git push)",
+      "PowerShell(git push *)",
+      "PowerShell(git -C * push*)",
+      "PowerShell(git -c * push*)",
+      "PowerShell(git commit)",
+      "PowerShell(git commit *)",
+      "PowerShell(npx cf workers secrets update*)",
+      "PowerShell(npx wrangler secret put*)"
+    ],
+    "ask": [
+      "mcp__computer-use",
+      "mcp__claude-in-chrome",
+      "Bash(gh *)",
+      "Bash(npm run deploy*)",
+      "Bash(npx cf deploy*)",
+      "Bash(npx cf * rollback*)",
+      "Bash(npx cf * delete*)",
+      "Bash(npx cf d1 migrations apply*)",
+      "Bash(npx wrangler deploy*)",
+      "Bash(npx wrangler rollback*)",
+      "Bash(npx wrangler delete*)",
+      "Bash(npx wrangler * delete*)",
+      "Bash(npx wrangler d1 migrations apply*)",
+      "PowerShell(gh *)",
+      "PowerShell(npm run deploy*)",
+      "PowerShell(npx cf deploy*)",
+      "PowerShell(npx cf * rollback*)",
+      "PowerShell(npx cf * delete*)",
+      "PowerShell(npx cf d1 migrations apply*)",
+      "PowerShell(npx wrangler deploy*)",
+      "PowerShell(npx wrangler rollback*)",
+      "PowerShell(npx wrangler delete*)",
+      "PowerShell(npx wrangler * delete*)",
+      "PowerShell(npx wrangler d1 migrations apply*)"
+    ]
+  }
+}
