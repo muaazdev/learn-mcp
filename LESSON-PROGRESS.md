@@ -1,6 +1,8 @@
 # Lesson progress
 
-- **Step:** 00, Readiness Check
-- **Last piece finished:** Claude project set up with the local folder, the project instructions, and permission rules in `.claude/settings.json` (not committed yet)
-- **Next:** check 2 (the terminal), then the other checks, then `NOTES.md`
-- **Ideas to check again:** rules that match command text can be bypassed, and access is the real boundary
+- **Step:** 00, Readiness Check, finished
+- **Next:** Step 01, Hello World, from the beginning, in a new thread
+- **Ideas to check again:**
+  - `async` and `await` (practise it in Step 01)
+  - a 404 is a response, while no response makes `fetch` throw
+- **Known issue:** the work-checker and practice-questions self-tests fail on Windows (already reported in the bootcamp repo)
